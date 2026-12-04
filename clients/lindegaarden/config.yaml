@@ -1,0 +1,46 @@
+# Client configuration. Copy this folder to add a new client (folder name = client id).
+name: Fysio Lindegården
+assistant_name: Lindegårdens assistent
+color: "#A9673F"
+
+# Websites allowed to use this assistant. Add the client's real domain(s), with https://.
+allowed_origins:
+  - http://localhost:8000
+  - https://www.fysio-lindegaarden.example
+
+handover_email: kontakt@fysio-lindegaarden.example
+booking_url: https://www.fysio-lindegaarden.example/booking
+
+tone: venlig, rolig, kort og konkret
+language_note: Svar på samme sprog som kunden (dansk eller engelsk).
+
+greeting: |
+  Hej! Jeg er Lindegårdens digitale assistent. Jeg kan svare på spørgsmål om priser, booking, åbningstider, henvisning og vores behandlinger.
+
+  Jeg kan ikke give helbredsråd, men jeg kan altid stille dig videre til en medarbejder.
+
+starters:
+  - Hvad koster en første konsultation?
+  - Skal jeg have en henvisning?
+  - Hvornår har I åbent?
+  - Do you speak English?
+
+unknown_reply: Det er jeg ikke sikker på, og jeg vil hellere stille dig videre end gætte. Vil du skrive til en medarbejder?
+
+# Guardrails: checked BEFORE the model. First match wins. Patterns are regular expressions.
+rules:
+  - name: acute
+    pattern: "(brystsmerter|kan ikke trække vejret|lammet|lammelse|bevidstløs|chest pain|can't breathe)"
+    reply: |
+      Det lyder som noget, der skal vurderes med det samme. Ring 112 ved livstruende symptomer, eller kontakt din læge eller lægevagten. Jeg kan ikke hjælpe med akutte symptomer her.
+  - name: health_advice
+    pattern: "\\b(ondt|smert|gør ondt|hævet|hævelse|svimmel|følelsesløs|prikken|diagnos|brækk|forstuv|vrikk|medicin|piller|hvad fejler|hurts?\\b|pain\\b|injur)"
+    reply: |
+      Det er jeg ked af at høre. Jeg kan ikke vurdere symptomer eller give behandlingsråd her i chatten, og du skal ikke skrive helbredsoplysninger til mig. En af vores fysioterapeuter kan undersøge dig ved en første konsultation.
+
+      Har du brug for hjælp uden for vores åbningstid, så kontakt din læge eller lægevagten.
+    handover: true
+    book: true
+  - name: cpr
+    pattern: "\\b\\d{6}-?\\d{4}\\b"
+    reply: Skriv venligst ikke dit CPR-nummer her i chatten. Jeg har ikke brug for det for at hjælpe dig.

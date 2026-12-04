@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testside · Fysio Lindegården (fiktiv)</title>
+<style>
+  body{font-family:Georgia,serif;margin:0;color:#2f2a25;background:#fbf8f3}
+  header{padding:60px 8vw;background:#f5efe6}
+  h1{font-weight:400;font-size:44px;margin:0 0 12px}
+  p{font-family:system-ui,sans-serif;color:#5e554c;max-width:52ch;line-height:1.6}
+  main{padding:40px 8vw;font-family:system-ui,sans-serif}
+  code{background:#eee4d6;padding:2px 6px;border-radius:4px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Fysio Lindegården</h1>
+  <p>Dette er en testside for en fiktiv klinik. Den viser, hvordan assistenten ser ud på en almindelig hjemmeside.</p>
+</header>
+<main>
+  <p>Assistenten er tilføjet med én linje kode, lige før <code>&lt;/body&gt;</code>:</p>
+  <p><code>&lt;script src="http://localhost:8000/widget.js" data-client="lindegaarden" defer&gt;&lt;/script&gt;</code></p>
+</main>
+<script src="/widget.js" data-client="lindegaarden" defer></script>
+</body>
+</html>

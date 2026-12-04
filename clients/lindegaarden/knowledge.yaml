@@ -1,0 +1,86 @@
+# The ONLY information the assistant may answer from. One entry per topic.
+# id: short, unique, no spaces. keywords: extra words customers might use (helps search).
+# book: true shows the booking button with this answer.
+
+- id: aabning
+  title: Åbningstider
+  keywords: åbent åbningstid lukket weekend lørdag søndag helligdag opening hours open
+  text: Mandag–torsdag 7.00–19.00. Fredag 7.00–16.00. Lørdag 9.00–13.00. Søndag og helligdage lukket.
+
+- id: adresse
+  title: Adresse og parkering
+  keywords: adresse ligger parkering parkere cykel bus metro station kørestol elevator tilgængelig address parking
+  text: Eksempelvej 12, 2200 København N, 1. sal med elevator og kørestolsadgang. Gratis 2-timers parkering i gaden. 5 minutters gang fra Nørrebro Station. Cykelparkering i gården.
+
+- id: booking
+  title: Booking
+  keywords: book booke bestille tid aftale online telefon ring ledig appointment
+  text: Book online døgnet rundt via vores bookingside, eller ring på 12 34 56 78 mandag–fredag 8.00–15.00. Første konsultation varer 60 minutter.
+  book: true
+
+- id: ventetid
+  title: Ventetid
+  keywords: ventetid ledig tid hurtigt akut i dag i morgen wait
+  text: Der er typisk en ledig tid inden for 3–5 hverdage. Vi kan ikke love akuttider samme dag.
+  book: true
+
+- id: afbud
+  title: Afbud og udeblivelse
+  keywords: afbud aflyse aflysning flytte ændre udeblivelse udebliver møder gebyr cancel
+  text: Afbud skal ske senest 24 timer før din tid, online eller på telefon. Ved senere afbud eller udeblivelse opkræves den fulde pris.
+
+- id: priser
+  title: Priser
+  keywords: pris priser koster kr dyrt konsultation 10-turskort price cost much consultation
+  text: Første konsultation (60 min) 650 kr. Opfølgende behandling 30 min 450 kr. Opfølgende behandling 45 min 550 kr. Holdtræning, 10-turskort 1.200 kr. Priserne er uden tilskud.
+
+- id: henvisning
+  title: Henvisning og tilskud fra sygesikringen
+  keywords: henvisning læge lægehenvisning tilskud sygesikring offentlig referral
+  text: Med henvisning fra din læge får du tilskud fra den offentlige sygesikring, og du betaler kun egenbetalingen. Du kan også komme uden henvisning til fuld pris. Husk henvisningen til første besøg.
+
+- id: sygeforsikring
+  title: Sygeforsikring og private forsikringer
+  keywords: sygeforsikring danmark forsikring privat sundhedsforsikring medlem insurance
+  text: Er du medlem af Sygeforsikringen danmark, kan du få tilskud til behandlingen; hvor meget afhænger af din gruppe. Vi samarbejder også med flere private sundhedsforsikringer. Tjek din dækning hos dit forsikringsselskab, før du booker.
+
+- id: behandlinger
+  title: Behandlinger
+  keywords: behandling tilbyder ryg nakke hovedpine skulder knæ sportsskade genoptræning graviditet dry needling træning treatments
+  text: Vi tilbyder fysioterapi for ryg, nakke, skuldre og knæ, hovedpine, sportsskader, privat genoptræning efter operation, behandling under og efter graviditet, dry needling og træningsterapi.
+
+- id: genoptraening
+  title: Genoptræningsplan fra hospitalet
+  keywords: genoptræningsplan hospital kommune operation kommunal
+  text: Har du fået en genoptræningsplan fra hospitalet, foregår den gratis genoptræning normalt i din kommune. Du kan også vælge privat genoptræning hos os til almindelig pris.
+
+- id: hold
+  title: Holdtræning
+  keywords: hold holdtræning pilates ryghold senior seniortræning gruppe klip class
+  text: Ryghold tirsdag 17.00–18.00. Pilates torsdag 18.00–19.00. Seniortræning onsdag 10.00–11.00. Holdene bruger 10-turskort til 1.200 kr. Højst 8 deltagere per hold.
+  book: true
+
+- id: medbring
+  title: Hvad skal jeg medbringe
+  keywords: medbringe medbring gang tøj påklædning forberede scanning sundhedskort bring
+  text: Tag behageligt tøj på, som du kan bevæge dig i. Medbring dit sundhedskort, eventuel lægehenvisning og svar på scanninger, hvis du har dem.
+
+- id: betaling
+  title: Betaling
+  keywords: betaling betale mobilepay kort kontant faktura payment
+  text: Du kan betale med MobilePay eller kort i klinikken. Vi tager ikke kontanter. Kvittering sendes på e-mail.
+
+- id: gavekort
+  title: Gavekort
+  keywords: gavekort gave gift card
+  text: Gavekort på 500 eller 1.000 kr. kan købes i klinikken og gælder i 2 år.
+
+- id: sprog
+  title: Sprog
+  keywords: engelsk english sprog language speak
+  text: Vi behandler på dansk og engelsk. We offer treatment in Danish and English.
+
+- id: kontakt
+  title: Kontakt
+  keywords: kontakt mail e-mail telefon telefonnummer nummer ringe skrive contact phone email
+  text: Telefon 12 34 56 78 (mandag–fredag 8.00–15.00). E-mail kontakt@fysio-lindegaarden.example. Vi svarer på e-mail inden for én hverdag.

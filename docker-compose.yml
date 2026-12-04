@@ -1,0 +1,10 @@
+services:
+  assistant:
+    build: .
+    env_file: .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./clients:/srv/clients:ro   # edit client files without rebuilding
+      - ./data:/srv/data            # logs and reports
+    restart: unless-stopped
